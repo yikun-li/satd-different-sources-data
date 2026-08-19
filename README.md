@@ -1,3 +1,5 @@
+
+
 # Replication Package for Automatic Identification of Self-Admitted Technical Debt from Four Different Sources
 
 ##### Authors: Yikun Li, Mohamed Soliman, Paris Avgeriou
@@ -17,19 +19,19 @@ We have assembled a replication package that includes a **comprehensive SATD dat
 ├── LICENSE
 ├── README.md
 ├── SATD Detector
-│   ├── requirements.txt
-│   └── satd_detector.py
+│   ├── requirements.txt
+│   └── satd_detector.py
 ├── SATD Keyowrds
-│   ├── SATD Keyowrds for different types of SATD
-│   │   ├── Keywords for code or design debt.txt
-│   │   ├── Keywords for documentation debt.txt
-│   │   ├── Keywords for requirement debt.txt
-│   │   └── Keywords for test debt.txt
-│   └── SATD Keywords for different sources
-│       ├── Keywords for code comments.txt
-│       ├── Keywords for commit messages.txt
-│       ├── Keywords for issues.txt
-│       └── Keywords for pull requests.txt
+│   ├── SATD Keyowrds for different types of SATD
+│   │   ├── Keywords for code or design debt.txt
+│   │   ├── Keywords for documentation debt.txt
+│   │   ├── Keywords for requirement debt.txt
+│   │   └── Keywords for test debt.txt
+│   └── SATD Keywords for different sources
+│       ├── Keywords for code comments.txt
+│       ├── Keywords for commit messages.txt
+│       ├── Keywords for issues.txt
+│       └── Keywords for pull requests.txt
 ├── satd-dataset-code_comments.csv
 ├── satd-dataset-commit_messages.csv
 ├── satd-dataset-issues.csv
@@ -53,8 +55,8 @@ We have assembled a replication package that includes a **comprehensive SATD dat
 3. Replace the file path with the real path and run the following command:
 
 ```bash
-python satd_detector.py 
-  --embed-vectors "{PATH}/fasttext_issue_300.bin"
+python satd_detector.py \
+  --embed-vectors "{PATH}/fasttext_issue_300.bin" \
   --snapshot "{PATH}/satd_detector.pt"
 ```
 
